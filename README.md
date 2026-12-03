@@ -173,6 +173,10 @@ windows/auto-check-install-https.bat
 
 [![Deploy on Zeabur](https://zeabur.com/button.svg)](https://zeabur.com/templates/898TLE?referralCode=iamtsm)
 
+#### One-Click Deployment on ZopDay
+
+[![Deploy to ZopDay](https://zop.dev/deploytozopday-inkhard.svg)](https://zop.dev/zopday/app/deploy?image=iamtsm/tl-rtc-file-api:latest&port=9092&name=tl-rtc-file&utm_source=github&utm_medium=one_click&utm_content=tl-rtc-file)
+
 ## Other Configuration Options
 
 #### Configuring the Database (Optional)
