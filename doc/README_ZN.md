@@ -183,6 +183,10 @@ windows/auto-check-install-https.bat
 
 [![Deploy on Zeabur](https://zeabur.com/button.svg)](https://zeabur.com/templates/898TLE?referralCode=iamtsm)
 
+#### Simafri 托管 VPS 部署
+
+[在 Simafri 托管 VPS 上部署 tl-rtc-file](https://www.simafri.com/en/guides/self-host-tl-rtc-file/)（英文指南）：使用官方 Docker 镜像的 https 模式，由 Caddy 在同一域名下提供页面和 `wss` 连接，并用共享密钥配置 coturn 中继。
+
 
 ## 其他配置项
 #### 配置数据库 (非必须步骤)

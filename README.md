@@ -177,6 +177,10 @@ windows/auto-check-install-https.bat
 
 [![Deploy to ZopDay](https://zop.dev/deploytozopday-inkhard.svg)](https://zop.dev/zopday/app/deploy?image=iamtsm/tl-rtc-file-api:latest&port=9092&name=tl-rtc-file&utm_source=github&utm_medium=one_click&utm_content=tl-rtc-file)
 
+#### Deployment on a Simafri managed VPS
+
+[Self-host tl-rtc-file on a Simafri managed VPS](https://www.simafri.com/en/guides/self-host-tl-rtc-file/): the official Docker images in HTTPS mode behind Caddy, with the page and the `wss` socket on one address, and a coturn relay configured with a shared secret.
+
 ## Other Configuration Options
 
 #### Configuring the Database (Optional)
